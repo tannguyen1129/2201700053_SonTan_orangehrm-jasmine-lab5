@@ -1,0 +1,16 @@
+{
+  "name": "orangehrm-jasmine-lab5",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jasmine"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "jasmine": "^6.1.0"
+  }
+}
